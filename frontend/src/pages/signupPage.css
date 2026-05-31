@@ -1,0 +1,74 @@
+@font-face {
+    font-family: 'Orbitron';
+    src: url('../assets/fonts/Orbitron-VariableFont_wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'ShareTech Mono';
+    src: url('../assets/fonts/ShareTechMono-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+.signup-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1f1e1e;
+}
+.signup-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: calc(20px + 2vmin);
+  color: rgb(23, 241, 7);
+}
+.signup-footer {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: calc(5px + 2vmin);
+  color: white;
+}
+.form-box{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+    background-color: #1f1e1e;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000;
+    min-width: 300px;
+}
+.input-field{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    font-family: 'ShareTech Mono', monospace;
+    background-color: lightslategrey;
+    color: black;
+    caret-color: white;
+}
+.input-field::placeholder{
+    color: white;
+    opacity: 1;
+}
+.signup-btn{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(23, 241, 7);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'ShareTech Mono', monospace;
+}
+.signup-btn:hover{
+    background-color:#007acc;
+}
